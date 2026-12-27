@@ -27,6 +27,7 @@ I am an MBA student passionate about Data Analytics and Data Science. I enjoy wo
 1. Student Performance Analysis Dashboard
 2. Titanic Survival Analysis
 3. E-commerce Sales Analysis
+4. Hospital Management Analysis
 
 ## 🎯 Career Goal
 To build a career as a Data Analyst and grow into a Data Scientist.
